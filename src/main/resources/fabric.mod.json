@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-input-jam-fix",
+  "version": "${version}",
+  "name": "Mac Input Jam Fix",
+  "description": "On macOS, makes keys held or pressed in GUI screens apply when the screen closes, matching Windows and Linux.",
+  "authors": [
+    {
+      "name": "ghtjason",
+      "contact": {
+        "homepage": "https://github.com/ghtjason"
+      }
+    }
+  ],
+  "contact": {
+    "sources": "https://github.com/ghtjason/mac-input-jam-fix",
+    "issues": "https://github.com/ghtjason/mac-input-jam-fix/issues"
+  },
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {},
+  "icon": "icon.png",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=1.16.1 <=1.21.8"
+  }
+}
