@@ -6,7 +6,7 @@
   "mixins": [
   ],
   "client": [
-    "MouseMixin"
+    "MouseHandlerMixin"
   ],
   "plugin": "com.ghtjason.jamfix.MacOnlyMixinPlugin",
   "injectors": {
