@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ghtjason.jamfix.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+  ],
+  "client": [
+    "MouseMixin"
+  ],
+  "plugin": "com.ghtjason.jamfix.MacOnlyMixinPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

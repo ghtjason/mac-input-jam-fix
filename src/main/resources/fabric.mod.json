@@ -20,6 +20,9 @@
   "environment": "client",
   "entrypoints": {},
   "icon": "icon.png",
+  "mixins": [
+    "mac-input-jam-fix.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=${loader_version}",
     "minecraft": ">=1.16.1 <=1.21.8"
